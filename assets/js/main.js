@@ -5,20 +5,20 @@
 
   const WHATSAPP = '910000000000';
   const cakes = [
-    {id:1,name:'Chocolate Truffle',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/product-chocolate-1.png',theme:['#211512','#6a3c30'],decor:'chocolate'},
-    {id:2,name:'Chocolate Raspberry',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/new-cake-5.png',theme:['#32151e','#8d3c52'],decor:'raspberry'},
-    {id:3,name:'Matilda Chocolate',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/product-chocolate-3.png',theme:['#1b1210','#4f2a22'],decor:'chocolate'},
-    {id:4,name:'Black Forest',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/new-cake-3.png',theme:['#281318','#6c202a'],decor:'cherry'},
-    {id:5,name:'Whipped Caramel Chocolate Ganache',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/product-chocolate-2.png',theme:['#2b1b17','#8a5736'],decor:'caramel'},
-    {id:6,name:'Espresso Cake',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/home-cake-4.png',theme:['#1c1210','#4a2c21'],decor:'coffee'},
-    {id:7,name:'Marble Cake with Chocolate Ganache',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹1,800/kg',image:'assets/img/new-cake-1.png',theme:['#e9dfd5','#624139'],decor:'chocolate'},
-    {id:8,name:'Berry Berry',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,600/kg',image:'assets/img/product-strawberry-3.png',theme:['#4d2230','#b86478'],decor:'berry'},
-    {id:9,name:'Pineapple Cake',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,600/kg',image:'assets/img/product-others-3.png',theme:['#6e5430','#d3a553'],decor:'pineapple'},
-    {id:10,name:'Mixed Fruits Cake',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,600/kg',image:'assets/img/product-strawberry-1.png',theme:['#593c30','#d58b68'],decor:'berry'},
-    {id:11,name:'White Chocolate Raspberry',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,600/kg',image:'assets/img/product-vanilla-2.png',theme:['#eee7dc','#9b5667'],decor:'raspberry'},
-    {id:12,name:'Caramel Cake',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,600/kg',image:'assets/img/product-dried-fruit-3.png',theme:['#624021','#c58b4e'],decor:'caramel'},
-    {id:13,name:'Old School Vanilla Cake with Pastry Cream',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,600/kg',image:'assets/img/product-vanilla-3.png',theme:['#eee5d6','#c7a875'],decor:'vanilla'},
-    {id:14,name:'Chocolate Bar Cheesecake',collection:'SIGNATURE',category:'signature',price:'₹2,500/kg',image:'assets/img/chocolate-bar-cheesecake.png',theme:['#e8ddd2','#54332a'],decor:'chocolate'}
+    {id:1,name:'Chocolate Truffle',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/product-chocolate-1.png',theme:['#211512','#6a3c30'],decor:'chocolate'},
+    {id:2,name:'Chocolate Raspberry',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/new-cake-5.png',theme:['#32151e','#8d3c52'],decor:'raspberry'},
+    {id:3,name:'Matilda Chocolate',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/product-chocolate-3.png',theme:['#1b1210','#4f2a22'],decor:'chocolate'},
+    {id:4,name:'Black Forest',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/new-cake-3.png',theme:['#281318','#6c202a'],decor:'cherry'},
+    {id:5,name:'Whipped Caramel Chocolate Ganache',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/product-chocolate-2.png',theme:['#2b1b17','#8a5736'],decor:'caramel'},
+    {id:6,name:'Espresso Cake',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/home-cake-4.png',theme:['#1c1210','#4a2c21'],decor:'coffee'},
+    {id:7,name:'Marble Cake with Chocolate Ganache',collection:'CHOCOLATE COLLECTION',category:'chocolate',price:'Starting from ₹2,000/kg',image:'assets/img/new-cake-1.png',theme:['#e9dfd5','#624139'],decor:'chocolate'},
+    {id:8,name:'Berry Berry',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,500/kg',image:'assets/img/product-strawberry-3.png',theme:['#4d2230','#b86478'],decor:'berry'},
+    {id:9,name:'Pineapple Cake',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,500/kg',image:'assets/img/product-others-3.png',theme:['#6e5430','#d3a553'],decor:'pineapple'},
+    {id:10,name:'Mixed Fruits Cake',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,500/kg',image:'assets/img/product-strawberry-1.png',theme:['#593c30','#d58b68'],decor:'berry'},
+    {id:11,name:'White Chocolate Raspberry',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,500/kg',image:'assets/img/product-vanilla-2.png',theme:['#eee7dc','#9b5667'],decor:'raspberry'},
+    {id:12,name:'Caramel Cake',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,500/kg',image:'assets/img/product-dried-fruit-3.png',theme:['#624021','#c58b4e'],decor:'caramel'},
+    {id:13,name:'Old School Vanilla Cake with Pastry Cream',collection:'VANILLA COLLECTION',category:'vanilla',price:'Starting from ₹1,500/kg',image:'assets/img/product-vanilla-3.png',theme:['#eee5d6','#c7a875'],decor:'vanilla'},
+    {id:14,name:'Chocolate Bar Cheesecake',collection:'SIGNATURE',category:'signature',price:'₹3,000/kg',image:'assets/img/chocolate-bar-cheesecake.png',theme:['#e8ddd2','#54332a'],decor:'chocolate'}
   ];
   const $ = (s,root=document) => root.querySelector(s);
   const $$ = (s,root=document) => [...root.querySelectorAll(s)];
@@ -98,15 +98,6 @@
   function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');if(modalReturnFocus&&typeof modalReturnFocus.focus==='function')modalReturnFocus.focus();modalReturnFocus=null}
   $('#modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
 
-  // Developer credit modal — mirrors the product modal's open/close/focus-trap behaviour.
-  const devModal=$('#devModal');let devReturnFocus=null;
-  function openDevModal(){devReturnFocus=document.activeElement;devModal.classList.add('open');devModal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');$('#devModalClose').focus()}
-  function closeDevModal(){devModal.classList.remove('open');devModal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');if(devReturnFocus&&typeof devReturnFocus.focus==='function')devReturnFocus.focus();devReturnFocus=null}
-  $('#devCreditBtn').addEventListener('click',openDevModal);
-  $('#devModalClose').addEventListener('click',closeDevModal);
-  devModal.addEventListener('click',e=>{if(e.target===devModal)closeDevModal()});
-  devModal.addEventListener('keydown',e=>{if(e.key!=='Tab'||!devModal.classList.contains('open'))return;const focusables=$$('a[href],button:not([disabled]),input,select,textarea,[tabindex]:not([tabindex="-1"])',devModal);if(!focusables.length)return;const first=focusables[0],last=focusables[focusables.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}});
-
   // Order form: creates a complete WhatsApp enquiry without fake checkout/payment.
   const orderCake=$('#orderCake');cakes.forEach(c=>{const o=document.createElement('option');o.value=c.name;o.textContent=`${String(c.id).padStart(2,'0')} · ${c.name} — ${c.price}`;orderCake.appendChild(o)});
   const orderAddon=$('#orderAddon');
@@ -135,7 +126,7 @@
   modal.addEventListener('keydown',e=>{if(e.key!=='Tab'||!modal.classList.contains('open'))return;const focusables=$$('a[href],button:not([disabled]),input,select,textarea,[tabindex]:not([tabindex="-1"])',modal);if(!focusables.length)return;const first=focusables[0],last=focusables[focusables.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}});
 
   // Keyboard navigation, excluding typing contexts.
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(modal.classList.contains('open'))closeModal();if(devModal.classList.contains('open'))closeDevModal();return}if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();scrollToCake(activeIndex+1)}if(e.key==='ArrowLeft'){e.preventDefault();scrollToCake(activeIndex-1)}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(modal.classList.contains('open'))closeModal();return}if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();scrollToCake(activeIndex+1)}if(e.key==='ArrowLeft'){e.preventDefault();scrollToCake(activeIndex-1)}});
 
   // Mobile navigation.
   const menuToggle=$('#menuToggle'),mobileMenu=$('#mobileMenu');
